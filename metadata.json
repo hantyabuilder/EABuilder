@@ -1,0 +1,6 @@
+{
+  "name": "AlgoDesk FX",
+  "description": "AI-powered Forex Expert Advisor builder for generating, backtesting, and exporting MQL4, MQL5, and Pine Script trading robots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
